@@ -1,7 +1,3 @@
-// PanelAcciones.js
-// Los cuatro botones: Alimentar, Jugar, Descansar y Reiniciar.
-// No recibe props: las funciones salen del contexto con useMascota().
-
 import React from "react";
 import { View, TouchableOpacity, Text, StyleSheet } from "react-native";
 import { useMascota } from "../context/MascotaContext";
