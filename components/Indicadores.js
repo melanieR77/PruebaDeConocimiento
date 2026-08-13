@@ -1,8 +1,3 @@
-// Indicadores.js
-// Muestra los tres indicadores (alimento, energía, ánimo) con su porcentaje
-// y una barrita de progreso simple hecha con Views.
-// No recibe props: los indicadores salen del contexto.
-
 import React from "react";
 import { View, Text, StyleSheet } from "react-native";
 import { useMascota } from "../context/MascotaContext";
