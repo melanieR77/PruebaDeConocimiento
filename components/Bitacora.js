@@ -1,7 +1,3 @@
-// Bitacora.js
-// Muestra la lista de eventos (del más nuevo al más viejo) con su hora.
-// No recibe props: la lista sale del contexto.
-
 import React from "react";
 import { View, Text, StyleSheet } from "react-native";
 import { useMascota } from "../context/MascotaContext";
