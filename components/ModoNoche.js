@@ -1,7 +1,3 @@
-// ModoNoche.js
-// Un Switch para prender/apagar el modo noche.
-// Todo sale del contexto: no recibe props.
-
 import React from "react";
 import { View, Text, Switch, StyleSheet } from "react-native";
 import { useMascota } from "../context/MascotaContext";
