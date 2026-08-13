@@ -1,13 +1,7 @@
-// Cabecera.js
-// Muestra la "imagen" de Pixel (un círculo de color, dibujado con View),
-// su nombre y su estado de ánimo.
-// No recibe props: toda la info la saca directo del contexto con useMascota().
-
 import React from "react";
 import { View, Text, StyleSheet } from "react-native";
 import { useMascota } from "../context/MascotaContext";
 
-// Elegimos un color distinto para el círculo según el estado de ánimo
 function colorSegunEstado(estadoAnimo) {
   if (estadoAnimo === "Feliz") return "#4CAF50";
   if (estadoAnimo === "Normal") return "#FFC107";
