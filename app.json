@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Pixel Mascota",
+    "slug": "pixel-mascota",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FFF7EC"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#FFF7EC"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
